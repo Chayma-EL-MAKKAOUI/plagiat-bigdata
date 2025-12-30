@@ -1,0 +1,26 @@
+# ═══════════════════════════════════════════════════════════════
+# PLAGIARISM DETECTION - STREAMLIT ENTERPRISE EDITION
+# With TF-IDF NLP Engine for fast similarity detection
+# ═══════════════════════════════════════════════════════════════
+
+# Core Streamlit
+streamlit==1.29.0
+
+# Data processing
+pandas==2.1.4
+numpy==1.26.2
+
+# NLP / Machine Learning (TF-IDF + Cosine Similarity)
+scikit-learn==1.3.2
+
+# Visualisation
+plotly==5.18.0
+
+# AWS/MinIO
+boto3==1.34.14
+
+# HTTP requests (GitHub API)
+requests==2.31.0
+
+# Utils
+python-dateutil==2.8.2

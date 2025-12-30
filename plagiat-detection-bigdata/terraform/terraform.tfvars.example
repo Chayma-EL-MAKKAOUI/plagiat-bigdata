@@ -1,0 +1,25 @@
+# ═══════════════════════════════════════════════════════════════════════════════
+#                    PLAGIAT DETECTION - TERRAFORM VARIABLES
+#                         ⚠️ COPIER CE FICHIER EN terraform.tfvars
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# ⚠️ REMPLACER PAR VOTRE TOKEN API DIGITALOCEAN
+do_token = "dop_v1_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+
+# Nom de votre clé SSH sur DigitalOcean (doit être ajoutée au préalable)
+ssh_key_name = "my-ssh-key"
+
+# Région DigitalOcean
+region = "fra1"  # Francfort, Europe
+
+# Taille de la Droplet
+droplet_size = "s-4vcpu-8gb"
+
+# Nom de la Droplet
+droplet_name = "plagiat-detection-server"
+
+# ⚠️ REMPLACER PAR VOTRE URL DE REPO GITHUB
+git_repo_url = "https://github.com/YOUR_USERNAME/plagiat-detection-bigdata.git"
+
+# Branche Git
+git_branch = "main"
